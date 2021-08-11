@@ -4,11 +4,11 @@
 
 Follow the `geonode-project` README and create a new project with a line like this:
 
-    django-admin startproject --template=./geonode-project -e py,sh,md,rst,json,yml,ini,env,sample,properties -n monitoring-cron -n Dockerfile geonode-CLIENTNAME
+    django-admin startproject --template=./geonode-project -e py,sh,md,rst,json,yml,ini,env,sample,properties -n monitoring-cron -n Dockerfile geonode_CLIENTNAME
 
 The project name will be in the form
 
-    geonode-[CLIENTNAME]
+    geonode_[CLIENTNAME]
 
 in this way we'll have the file list inside the project ordered the same way for every project (to sysops it's a good thing).
 
